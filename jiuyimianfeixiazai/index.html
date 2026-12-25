@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一免费下载软件_安全下载工具平台_九一免费下载软件官方入口</title>
+<meta name="description" content="九一免费下载软件是专注安全软件下载的平台，提供九一免费下载软件官方入口、下载指南、常见问题与版本资讯，安装包经过校验，资源更新及时可靠。">
+<meta name="keywords" content="九一免费下载软件,软件下载,官方入口,安全下载">
+<link rel="canonical" href="https://www.jiuyi-download.com/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#144a9e;
+  --brand-soft:#e8f0fe;
+  --accent:#00a389;
+  --accent-soft:#e2f6f2;
+  --ink:#1b2430;
+  --ink-2:#475463;
+  --ink-3:#7a8697;
+  --line:#dfe5ec;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,48,88,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+ul{margin:0;padding:0;list-style:none}
+.container{width:min(1140px,92vw);margin:0 auto}
+
+/* 顶栏 */
+.topbar{background:var(--ink);color:#c9d4e2;font-size:.82rem;padding:.4rem 0}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar span{color:#eef3f9}
+
+/* 头部导航 */
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--ink);letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+nav.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:.42rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+nav.main-nav a.current{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .6rem;font-size:1.05rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle:focus{outline:2px solid var(--brand);outline-offset:2px}
+
+/* 主视觉 */
+.hero{
+  background:
+    radial-gradient(900px 380px at 85% -10%,rgba(0,163,137,.16),transparent 60%),
+    linear-gradient(160deg,#eef4ff 0%,#f7f9fc 60%,#ffffff 100%);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.badge{
+  display:inline-block;background:var(--accent-soft);color:#0b6b5c;
+  font-size:.78rem;font-weight:700;padding:.25rem .7rem;border-radius:999px;letter-spacing:.4px;
+}
+h1{font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1.3;margin:.85rem 0 .8rem;letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#c7d7f2}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero-figure{
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:.7rem;
+  box-shadow:var(--shadow);
+}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-3);padding:.5rem .3rem 0}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.7rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-3)}
+
+/* 通用区块 */
+section{padding:3.2rem 0}
+.sec-head{margin-bottom:1.9rem;max-width:760px}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:1px;text-transform:uppercase}
+h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:.35rem 0 .6rem;line-height:1.35}
+h3{font-size:1.05rem;margin:0 0 .5rem}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.97rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9dbf7}
+.card p{color:var(--ink-2);font-size:.93rem;margin:.2rem 0 0}
+.card .icon{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:.8rem;
+}
+.card.alt-icon .icon{background:var(--accent-soft);color:#0b6b5c}
+
+/* 筛选 + 软件列表 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.36rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;
+}
+.search-box input{border:none;outline:none;font-size:.9rem;width:170px;background:transparent;color:var(--ink)}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.14)}
+.app-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.app-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  display:flex;flex-direction:column;gap:.6rem;transition:transform .2s,box-shadow .2s;
+}
+.app-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.app-top{display:flex;align-items:center;gap:.75rem}
+.app-logo{
+  width:46px;height:46px;border-radius:12px;flex:0 0 auto;display:grid;place-items:center;
+  font-weight:800;color:#fff;font-size:1.05rem;background:linear-gradient(135deg,var(--brand),#4a8cf7);
+}
+.app-logo.g2{background:linear-gradient(135deg,#00a389,#3fcfae)}
+.app-logo.g3{background:linear-gradient(135deg,#6b5bd2,#9a86f0)}
+.app-logo.g4{background:linear-gradient(135deg,#e0742e,#f0ab5c)}
+.app-logo.g5{background:linear-gradient(135deg,#c8407c,#ef86ad)}
+.app-logo.g6{background:linear-gradient(135deg,#2f7f6a,#5eb99f)}
+.app-meta h3{margin:0;font-size:1rem}
+.app-meta .sub{font-size:.8rem;color:var(--ink-3)}
+.app-card p{font-size:.88rem;color:var(--ink-2);margin:0}
+.app-foot{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.5rem}
+.tag{font-size:.74rem;background:var(--brand-soft);color:var(--brand-dark);padding:.14rem .55rem;border-radius:6px;font-weight:600}
+.tag.green{background:var(--accent-soft);color:#0b6b5c}
+.mini-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:8px;font-size:.8rem;padding:.32rem .7rem;cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.mini-btn.liked{background:#fff1f3;border-color:#f3b0bd;color:#c22a4b}
+.mini-btn.saved{background:var(--accent-soft);border-color:#9fd8cb;color:#0b6b5c}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 下载步骤 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:st}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:st;content:"0" counter(st);
+  font-size:1.5rem;font-weight:800;color:#ccd8ea;display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:.98rem}
+.step p{font-size:.87rem;color:var(--ink-2);margin:0}
+
+/* 资讯 */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;
+}
+.news-item img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;background:#e8eef7}
+.news-item time{font-size:.78rem;color:var(--ink-3);display:block}
+.news-item h3{font-size:1rem;margin:.2rem 0 .25rem}
+.news-item p{font-size:.87rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+details[open]{border-color:#c9dbf7;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:600;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+  font-size:.97rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-weight:800;font-size:1.1rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 .95rem;color:var(--ink-2);font-size:.9rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),#2b7de0 55%,var(--accent));
+  color:#fff;border-radius:20px;padding:2.3rem;display:flex;justify-content:space-between;
+  align-items:center;gap:1.5rem;flex-wrap:wrap;
+}
+.cta h2{color:#fff;margin:0 0 .4rem}
+.cta p{margin:0;color:#dbe8fb;font-size:.94rem}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta .btn-primary:hover{background:#eaf2ff;color:var(--brand-dark)}
+
+/* 页脚 */
+footer.site-foot{background:var(--ink);color:#b9c6d6;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site-foot h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer.site-foot a{color:#b9c6d6;font-size:.88rem}
+footer.site-foot a:hover{color:#fff}
+footer.site-foot li{margin-bottom:.4rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fa0b5}
+
+/* Toast & 回到顶部 */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:rgba(20,30,44,.94);color:#fff;padding:.6rem 1.1rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:26px;width:44px;height:44px;border-radius:12px;border:none;
+  background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:.25s;box-shadow:0 8px 20px rgba(31,111,235,.32);z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .app-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:block}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(24,48,88,.08);
+    padding:.6rem 4vw 1rem;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.2rem}
+  nav.main-nav a{padding:.62rem .7rem}
+  header.site-head{position:sticky}
+  .hero{padding:2.4rem 0 2.2rem}
+  .grid-3,.grid-2,.app-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{aspect-ratio:16/7}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .cta{padding:1.7rem;text-align:left}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"九一免费下载软件",
+  "alternateName":"九一免费下载软件官方入口",
+  "url":"https://www.jiuyi-download.com/",
+  "description":"九一免费下载软件是专注安全软件下载的平台，提供软件安装包校验、版本资讯与使用指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"九一免费下载软件",
+    "url":"https://www.jiuyi-download.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jiuyi-download.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>安装包均经 SHA-256 校验 · 更新至 2026 年 12 月</span>
+    <span>官方邮箱：service@jiuyi-download.com</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="container head-inner">
+    <a class="logo" href="#home">
+      <span class="logo-mark">91</span>
+      <span>九一免费下载软件</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#home" class="current">首页</a></li>
+        <li><a href="#advantages">平台优势</a></li>
+        <li><a href="#software">软件下载</a></li>
+        <li><a href="#guide">下载步骤</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- 主视觉 -->
+  <section class="hero" id="home" aria-labelledby="h1-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">安全 · 免费 · 官方校验</span>
+        <h1 id="h1-title"><em>九一免费下载软件</em>：让每次安装都放心</h1>
+        <p class="lead">九一免费下载软件平台聚合常用办公、系统工具、影音与效率类软件，所有安装包在上架前完成哈希校验与多引擎扫描，页面提供清晰的版本说明、系统要求与安装指引，帮助用户在手机与电脑上快速找到需要的工具，减少来源不明安装包带来的隐患。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#software">查看可下载软件</a>
+          <a class="btn btn-ghost" href="#guide">了解安装步骤</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,200+</b><span>已校验安装包</span></div>
+          <div class="stat"><b>96.4%</b><span>用户满意度</span></div>
+          <div class="stat"><b>24h</b><span>版本更新监测</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="九一免费下载软件平台上的多设备软件下载与安装界面示意" width="900" height="620" loading="eager">
+        <figcaption>桌面端与移动端统一入口，软件版本与校验信息一目了然。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 平台优势 -->
+  <section id="advantages" aria-labelledby="adv-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Why Jiuyi</span>
+        <h2 id="adv-title">为什么选择九一免费下载软件</h2>
+        <p>我们相信，免费不等于随意。九一免费下载软件把校验、说明书和更新记录放在同一个页面，让下载过程可查、可比、可追踪。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon">安</div>
+          <h3>发布前多重校验</h3>
+          <p>每个软件包上传后都会计算 SHA-256 并记录在页面，同时经过多引擎扫描与重复文件比对，异常项在审核阶段即被拦截，安装包状态实时标注。</p>
+        </article>
+        <article class="card alt-icon">
+          <div class="icon">快</div>
+          <h3>版本更新快人一步</h3>
+          <p>监测系统每日巡检主流软件的版本发布动态，九一免费下载软件在确认稳定版后同步更新详情页，附更新日志与兼容系统说明，减少重复试错。</p>
+        </article>
+        <article class="card">
+          <div class="icon">清</div>
+          <h3>页面干净无捆绑</h3>
+          <p>下载入口直达原始安装包，不夹带第三方下载器，不诱导点击，说明文字平实准确，让用户像阅读产品说明书一样完成安装准备。</p>
+        </article>
+        <article class="card alt-icon">
+          <div class="icon">导</div>
+          <h3>安装指引清晰</h3>
+          <p>从下载、校验到首次启动，每一步都配有说明要点，覆盖 Windows、macOS、Android 等常见环境，新手也能独立完成。</p>
+        </article>
+        <article class="card">
+          <div class="icon">评</div>
+          <h3>真实使用反馈</h3>
+          <p>提供点赞与收藏功能，用户可标记常用工具、保存安装清单，反馈会汇总为版本推荐参考，帮助后来者减少筛选时间。</p>
+        </article>
+        <article class="card alt-icon">
+          <div class="icon">护</div>
+          <h3>隐私与合规并重</h3>
+          <p>九一免费下载软件不收集与下载无关的个人信息，页面不嵌入追踪脚本，遵守软件分发规范与知识产权要求，尊重开发者署名。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 软件下载 -->
+  <section id="software" class="alt" aria-labelledby="sw-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Download Center</span>
+        <h2 id="sw-title">九一免费下载软件精选推荐</h2>
+        <p>按分类筛选或直接搜索关键词，快速定位需要的软件。点击「点赞」标记你常用的工具，点击「收藏」即可加入个人安装清单。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="office">办公效率</button>
+        <button class="chip" data-filter="system">系统工具</button>
+        <button class="chip" data-filter="media">影音娱乐</button>
+        <button class="chip" data-filter="security">安全防护</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索软件名称或用途" aria-label="搜索软件名称或用途">
+        </label>
+      </div>
+
+      <div class="app-grid" id="appGrid">
+        <article class="app-card" data-cat="office" data-name="轻文档编辑器">
+          <div class="app-top">
+            <div class="app-logo">文</div>
+            <div class="app-meta">
+              <h3>轻文档编辑器</h3>
+              <span class="sub">办公效率 · 2026.12.18 更新</span>
+            </div>
+          </div>
+          <p>支持多格式文档打开与另存，体积轻巧，适合老旧设备与临时查阅资料。安装包已完成校验，附系统兼容说明。</p>
+          <div class="app-foot">
+            <span class="tag">免费</span>
+            <span class="tag green">已校验</span>
+            <button class="mini-btn like-btn" type="button">赞 <span class="like-num">128</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="app-card" data-cat="system" data-name="系统清理助手">
+          <div class="app-top">
+            <div class="app-logo g2">清</div>
+            <div class="app-meta">
+              <h3>系统清理助手</h3>
+              <span class="sub">系统工具 · 2026.12.15 更新</span>
+            </div>
+          </div>
+          <p>清理临时文件、缓存与无用注册表项，提供扫描预览后再执行，避免误删。界面简洁，适合每周例行维护。</p>
+          <div class="app-foot">
+            <span class="tag">免费</span>
+            <span class="tag green">已校验</span>
+            <button class="mini-btn like-btn" type="button">赞 <span class="like-num">96</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="app-card" data-cat="media" data-name="高清影音播放器">
+          <div class="app-top">
+            <div class="app-logo g3">影</div>
+            <div class="app-meta">
+              <h3>高清影音播放器</h3>
+              <span class="sub">影音娱乐 · 2026.12.12 更新</span>
+            </div>
+          </div>
+          <p>常见视频音频格式开箱即播，支持硬件加速与字幕匹配，低配设备也能流畅播放高清片源，安装后无附加组件。</p>
+          <div class="app-foot">
+            <span class="tag">免费</span>
+            <span class="tag green">已校验</span>
+            <button class="mini-btn like-btn" type="button">赞 <span class="like-num">173</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="app-card" data-cat="security" data-name="终端安全卫士">
+          <div class="app-top">
+            <div class="app-logo g4">护</div>
+            <div class="app-meta">
+              <h3>终端安全卫士</h3>
+              <span class="sub">安全防护 · 2026.12.10 更新</span>
+            </div>
+          </div>
+          <p>实时监测启动项与可疑下载行为，提供手动扫描与隔离区管理，占用资源低，不影响日常办公节奏。</p>
+          <div class="app-foot">
+            <span class="tag">免费</span>
+            <span class="tag green">已校验</span>
+            <button class="mini-btn like-btn" type="button">赞 <span class="like-num">142</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="app-card" data-cat="office" data-name="便签与待办清单">
+          <div class="app-top">
+            <div class="app-logo g5">签</div>
+            <div class="app-meta">
+              <h3>便签与待办清单</h3>
+              <span class="sub">办公效率 · 2026.12.08 更新</span>
+            </div>
+          </div>
+          <p>桌面悬浮便签配合待办提醒，支持颜色分类与快速检索，把零散事项收拢到同一处，适合项目跟进与日常规划。</p>
+          <div class="app-foot">
+            <span class="tag">免费</span>
+            <span class="tag green">已校验</span>
+            <button class="mini-btn like-btn" type="button">赞 <span class="like-num">87</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="app-card" data-cat="system" data-name="驱动检测工具">
+          <div class="app-top">
+            <div class="app-logo g6">驱</div>
+            <div class="app-meta">
+              <h3>驱动检测工具</h3>
+              <span class="sub">系统工具 · 2026.12.05 更新</span>
+            </div>
+          </div>
+          <p>识别主板、显卡、网卡等硬件型号，列出匹配驱动与版本号，修改前可创建还原点，降低折腾成本。</p>
+          <div class="app-foot">
+            <span class="tag">免费</span>
+            <span class="tag green">已校验</span>
+            <button class="mini-btn like-btn" type="button">赞 <span class="like-num">118</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 下载步骤 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">How To</span>
+        <h2 id="guide-title">四步完成九一免费下载软件安装</h2>
+        <p>按顺序操作即可，全程无需注册账号，也不会被要求安装额外程序。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认需求与系统</h3>
+          <p>在软件卡片上核对适用系统与版本号，确认本机磁盘空间足够，避免重复下载同一版本。</p>
+        </div>
+        <div class="step">
+          <h3>获取并校验文件</h3>
+          <p>点击下载后查看页面提供的校验值，使用系统自带工具比对哈希，确认一致再进入安装。</p>
+        </div>
+        <div class="step">
+          <h3>按向导完成安装</h3>
+          <p>运行安装程序，建议选择自定义路径并留意勾选项；如遇权限提示，请确认来源为本页下载。</p>
+        </div>
+        <div class="step">
+          <h3>首次启动与设置</h3>
+          <p>启动软件后按需调整语言、更新策略与开机自启；建议保留安装包以便日后回滚。</p>
+        </div>
+      </div>
+      <div class="cta" style="margin-top:1.8rem">
+        <div>
+          <h2>需要更详细的版本对照？</h2>
+          <p>九一免费下载软件整理了一份版本差异速查说明，帮助你判断该升级还是继续使用当前版本。</p>
+        </div>
+        <button class="btn btn-primary" type="button" id="shareBtn">复制页面链接分享</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="alt" aria-labelledby="news-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Newsroom</span>
+        <h2 id="news-title">软件资讯与更新动态</h2>
+        <p>关注版本发布节奏、兼容性提示与安全公告，让工具使用更从容。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=70" alt="电脑终端上进行软件版本更新校验的操作画面" width="400" height="250" loading="lazy">
+          <div>
+            <time datetime="2026-12-22">2026-12-22</time>
+            <h3>12 月软件包校验结果公告</h3>
+            <p>本月九一免费下载软件共完成 186 个安装包的重新校验，其中 4 个存在签名变更的版本已标注说明，用户可按需选择是否升级。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=400&q=70" alt="团队讨论办公软件筛选与安装流程的场景照片" width="400" height="250" loading="lazy">
+          <div>
+            <time datetime="2026-12-16">2026-12-16</time>
+            <h3>办公类工具筛选清单更新</h3>
+            <p>围绕文档、待办与截图三类高频需求，平台补充了轻量与功能完整两类推荐组合，方便不同设备配置的用户快速取舍。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=400&q=70" alt="电脑屏幕上查看软件安装与安全扫描结果的画面" width="400" height="250" loading="lazy">
+          <div>
+            <time datetime="2026-12-09">2026-12-09</time>
+            <h3>年末清理与备份工具专题</h3>
+            <p>年终数据整理阶段，建议先备份再进行磁盘清理。九一免费下载软件整理了清理前后注意事项，减少误删风险。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于九一免费下载软件的常见问题</h2>
+        <p>下载前先看这里，多数疑问都能在此找到答案。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>九一免费下载软件的安装包是否附带其他程序？</summary>
+          <p>平台提供的安装包保持原始发布状态，不附加下载器或推广组件。如安装过程中出现额外选项，请立即中止并核对来源与校验值。</p>
+        </details>
+        <details>
+          <summary>如何确认下载的软件是正版版本？</summary>
+          <p>每个详情页会列出发布者、版本号与校验值。使用系统工具计算本地文件哈希并与页面比对，一致即可确认文件未被篡改。</p>
+        </details>
+        <details>
+          <summary>为什么有些软件显示暂时不可下载？</summary>
+          <p>当发布方正在更新、签名发生变化或扫描发现风险项时，页面会临时下架并显示提示，待重新校验通过后再恢复，以保证下载安全。</p>
+        </details>
+        <details>
+          <summary>收藏和点赞的数据会保存吗？</summary>
+          <p>收藏与点赞状态保存在当前浏览器中，用于本机快速定位常用工具；清除浏览器数据后标记会重置，不影响软件本身使用。</p>
+        </details>
+        <details>
+          <summary>软件更新后需要卸载旧版本吗？</summary>
+          <p>多数工具支持覆盖安装，但涉及驱动、安全类软件时建议先创建系统还原点或备份关键配置，再按官方说明执行升级。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>九一免费下载软件</h4>
+        <p style="font-size:.88rem;margin:0 0 .6rem;color:#9fb0c4">专注于安全、透明、可校验的软件分发服务，为普通用户提供可靠的下载入口与清晰的安装指引。</p>
+        <p style="font-size:.88rem;margin:0;color:#9fb0c4">工作时间：周一至周五 09:00–18:00</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#advantages">平台优势</a></li>
+          <li><a href="#software">软件下载</a></li>
+          <li><a href="#guide">下载步骤</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">校验说明</a></li>
+          <li><a href="#software">软件清单</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 九一免费下载软件 · 页面内容用于软件下载指引</span>
+      <span>所有同名软件权利归其原作者所有</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if (e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(s, i){ if (s && s.offsetTop <= y) idx = i; });
+    navLinks.forEach(function(a, i){ a.classList.toggle('current', i === idx); });
+    document.getElementById('toTop').classList.toggle('show', window.scrollY > 500);
+  }, { passive:true });
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('appGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.app-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('searchInput');
+  var currentFilter = 'all';
+  var emptyBox = document.createElement('div');
+  emptyBox.className = 'empty';
+  emptyBox.textContent = '没有找到匹配的软件，请尝试更换关键词或切换分类。';
+
+  function applyFilter(){
+    var kw = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var okCat = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var okKw = !kw || card.dataset.name.toLowerCase().indexOf(kw) > -1 || card.textContent.toLowerCase().indexOf(kw) > -1;
+      var show = okCat && okKw;
+      card.style.display = show ? 'flex' : 'none';
+      if (show) visible++;
+    });
+    if (emptyBox.parentNode) emptyBox.parentNode.removeChild(emptyBox);
+    if (visible === 0) grid.appendChild(emptyBox);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 & 收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if (likeBtn){
+      var numEl = likeBtn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      if (likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        numEl.textContent = n - 1;
+        toast('已取消点赞');
+      } else {
+        likeBtn.classList.add('liked');
+        numEl.textContent = n + 1;
+        toast('已点赞，感谢你的反馈');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if (saveBtn){
+      if (saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '收藏';
+        toast('已从安装清单移除');
+      } else {
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '已收藏';
+        toast('已加入安装清单');
+      }
+    }
+  });
+
+  /* 复制链接分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制，可发送给同事'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var input = document.createElement('input');
+      input.value = url;
+      document.body.appendChild(input);
+      input.select();
+      try { document.execCommand('copy'); toast('页面链接已复制，可发送给同事'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(input);
+    }
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
